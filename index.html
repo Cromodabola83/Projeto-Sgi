@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="<!-- figma:lang -->">
+  <head>
+    <!-- figma:head-start -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#171a16" />
+    <title><!-- figma:title --></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+    <!-- figma:head-end -->
+  </head>
+  <body>
+    <!-- figma:body-start -->
+    <header class="main-header">
+      <a class="brand" href="#inicio" aria-label="SGI — início">
+        <b>SGI</b>
+        <span><strong>Sistemas Gráficos</strong><small>e Interação</small></span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a class="active" href="#catalogo">Catálogo</a>
+        <a href="#destaque">Explorar 3D</a>
+        <a class="nav-about" href="#sobre">Sobre</a>
+      </nav>
+      <a class="text-link desktop-only" href="#catalogo">VER COLEÇÃO <span aria-hidden="true">→</span></a>
+    </header>
+
+    <main id="inicio">
+      <section class="hero shell" id="destaque">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <div>
+              <p class="eyebrow lime"><i></i> EXPERIÊNCIA INTERATIVA 3D</p>
+              <h1>Move-te<br />para o <em>futuro.</em></h1>
+              <p>Explora trotinetes elétricas em detalhe. Compara especificações e encontra o modelo que acompanha o teu ritmo.</p>
+            </div>
+            <a class="lime-button" href="#catalogo">Explorar Modelos em 3D <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-image">
+            <div class="scooter-visual hero-visual" style="--accent:#c8ff3d">
+              <img src="/assets/scooter-hero.png" alt="Trotinete elétrica de alto desempenho em estúdio escuro" />
+            </div>
+            <div class="interaction-hint"><span>↔ &nbsp; Passe o rato para explorar</span><small>360° VIEW</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="catalog" id="catalogo">
+        <div class="shell">
+          <div class="section-heading">
+            <div><p class="eyebrow">CATÁLOGO / 2025</p><h2>Escolhe o teu modelo.</h2></div>
+            <p>Compara especificações técnicas e visualiza cada detalhe antes de escolher.</p>
+          </div>
+
+          <div class="toolbar">
+            <div class="toolbar-top">
+              <div class="results">
+                <button class="dark-button" id="filter-toggle" type="button" aria-expanded="false">☰ &nbsp; Filtros <b id="filter-count" hidden>0</b></button>
+                <span><strong id="result-count">8</strong> resultados</span>
+              </div>
+              <label>ORDENAR POR
+                <select id="sort-select">
+                  <option value="price-asc">Preço: menor para maior</option>
+                  <option value="price-desc">Preço: maior para menor</option>
+                  <option value="name">Nome: A–Z</option>
+                </select>
+              </label>
+            </div>
+            <div class="filter-panel" id="filter-panel">
+              <div class="range-control">
+                <div><b>PREÇO MÁXIMO</b><span id="price-output">€1300</span></div>
+                <input id="price-filter" type="range" min="450" max="1300" step="50" value="1300" aria-label="Preço máximo" />
+              </div>
+              <div>
+                <b class="filter-title">AUTONOMIA MÍNIMA</b>
+                <div class="chips" data-filter-group="range">
+                  <button class="active" type="button" data-value="0">Todas</button>
+                  <button type="button" data-value="40">40+ km</button>
+                  <button type="button" data-value="60">60+ km</button>
+                </div>
+              </div>
+              <div>
+                <b class="filter-title">VELOCIDADE MÍNIMA</b>
+                <div class="chips" data-filter-group="speed">
+                  <button class="active" type="button" data-value="0">Todas</button>
+                  <button type="button" data-value="35">35+ km/h</button>
+                  <button type="button" data-value="45">45+ km/h</button>
+                </div>
+              </div>
+              <button class="clear-link" id="clear-filters" type="button">Limpar filtros</button>
+            </div>
+          </div>
+
+          <div class="product-grid" id="product-grid">
+            <article class="product-card" data-name="Volt S1" data-price="449" data-range="32" data-speed="25">
+              <div class="card-media"><div class="scooter-visual" style="--accent:#c8ff3d"><img src="/assets/scooter-hero.png" alt="Volt S1" /></div><span class="tag">URBANO</span><div class="preview-cue">◫ &nbsp; Rodar 3D / Pré-visualização</div></div>
+              <div class="card-body"><h3>Volt S1</h3><div class="mini-specs"><span>▣ 32 km</span><span>◴ 25 km/h</span></div><div class="price-row"><div><small>DESDE</small><strong>€449</strong></div><a class="dark-button" href="#contacto">Ver detalhes →</a></div></div>
+            </article>
+            <article class="product-card" data-name="Metro Lite" data-price="529" data-range="28" data-speed="25">
+              <div class="card-media"><div class="scooter-visual" style="--accent:#bf9cff"><img src="/assets/scooter-hero.png" alt="Metro Lite" /></div><span class="tag">ULTRALIGHT</span><div class="preview-cue">◫ &nbsp; Rodar 3D / Pré-visualização</div></div>
+              <div class="card-body"><h3>Metro Lite</h3><div class="mini-specs"><span>▣ 28 km</span><span>◴ 25 km/h</span></div><div class="price-row"><div><small>DESDE</small><strong>€529</strong></div><a class="dark-button" href="#contacto">Ver detalhes →</a></div></div>
+            </article>
+            <article class="product-card" data-name="Core 8" data-price="579" data-range="38" data-speed="28">
+              <div class="card-media"><div class="scooter-visual" style="--accent:#67e8c1"><img src="/assets/scooter-hero.png" alt="Core 8" /></div><span class="tag">ESSENTIAL</span><div class="preview-cue">◫ &nbsp; Rodar 3D / Pré-visualização</div></div>
+              <div class="card-body"><h3>Core 8</h3><div class="mini-specs"><span>▣ 38 km</span><span>◴ 28 km/h</span></div><div class="price-row"><div><small>DESDE</small><strong>€579</strong></div><a class="dark-button" href="#contacto">Ver detalhes →</a></div></div>
+            </article>
+            <article class="product-card" data-name="Apex City" data-price="629" data-range="45" data-speed="30">
+              <div class="card-media"><div class="scooter-visual" style="--accent:#7ce7ff"><img src="/assets/scooter-hero.png" alt="Apex City" /></div><span class="tag">COMMUTER</span><div class="preview-cue">◫ &nbsp; Rodar 3D / Pré-visualização</div></div>
+              <div class="card-body"><h3>Apex City</h3><div class="mini-specs"><span>▣ 45 km</span><span>◴ 30 km/h</span></div><div class="price-row"><div><small>DESDE</small><strong>€629</strong></div><a class="dark-button" href="#contacto">Ver detalhes →</a></div></div>
+            </article>
+            <article class="product-card" data-name="Nomad X" data-price="849" data-range="55" data-speed="40">
+              <div class="card-media"><div class="scooter-visual" style="--accent:#ff8a4c"><img src="/assets/scooter-hero.png" alt="Nomad X" /></div><span class="tag">ALL-TERRAIN</span><div class="preview-cue">◫ &nbsp; Rodar 3D / Pré-visualização</div></div>
+              <div class="card-body"><h3>Nomad X</h3><div class="mini-specs"><span>▣ 55 km</span><span>◴ 40 km/h</span></div><div class="price-row"><div><small>DESDE</small><strong>€849</strong></div><a class="dark-button" href="#contacto">Ver detalhes →</a></div></div>
+            </article>
+            <article class="product-card" data-name="Vector GT" data-price="999" data-range="62" data-speed="45">
+              <div class="card-media"><div class="scooter-visual" style="--accent:#f9d84a"><img src="/assets/scooter-hero.png" alt="Vector GT" /></div><span class="tag">GRAND TOURING</span><div class="preview-cue">◫ &nbsp; Rodar 3D / Pré-visualização</div></div>
+              <div class="card-body"><h3>Vector GT</h3><div class="mini-specs"><span>▣ 62 km</span><span>◴ 45 km/h</span></div><div class="price-row"><div><small>DESDE</small><strong>€999</strong></div><a class="dark-button" href="#contacto">Ver detalhes →</a></div></div>
+            </article>
+            <article class="product-card" data-name="Flux Pro" data-price="1199" data-range="70" data-speed="50">
+              <div class="card-media"><div class="scooter-visual" style="--accent:#c8ff3d"><img src="/assets/scooter-hero.png" alt="Flux Pro" /></div><span class="tag">PERFORMANCE</span><div class="preview-cue">◫ &nbsp; Rodar 3D / Pré-visualização</div></div>
+              <div class="card-body"><h3>Flux Pro</h3><div class="mini-specs"><span>▣ 70 km</span><span>◴ 50 km/h</span></div><div class="price-row"><div><small>DESDE</small><strong>€1199</strong></div><a class="dark-button" href="#contacto">Ver detalhes →</a></div></div>
+            </article>
+            <article class="product-card" data-name="Neo Dual" data-price="1299" data-range="68" data-speed="55">
+              <div class="card-media"><div class="scooter-visual" style="--accent:#ff6e6e"><img src="/assets/scooter-hero.png" alt="Neo Dual" /></div><span class="tag">DUAL MOTOR</span><div class="preview-cue">◫ &nbsp; Rodar 3D / Pré-visualização</div></div>
+              <div class="card-body"><h3>Neo Dual</h3><div class="mini-specs"><span>▣ 68 km</span><span>◴ 55 km/h</span></div><div class="price-row"><div><small>DESDE</small><strong>€1299</strong></div><a class="dark-button" href="#contacto">Ver detalhes →</a></div></div>
+            </article>
+          </div>
+
+          <div class="empty" id="empty-state" hidden>
+            <h2>Nenhum modelo encontrado</h2>
+            <p>Experimenta ajustar os filtros para ver mais resultados.</p>
+            <button class="dark-button" type="button" data-clear>Limpar filtros</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="sobre">
+      <div class="shell footer-grid">
+        <div><div class="footer-brand"><b>SGI</b><strong>Sistemas Gráficos e Interação</strong></div><p>Portal académico de exploração e comparação interativa de mobilidade elétrica.</p></div>
+        <div><small>NAVEGAÇÃO</small><a href="#catalogo">Catálogo</a><a href="#destaque">Experiência 3D</a><a href="#inicio">Voltar ao topo</a></div>
+        <div id="contacto"><small class="lime">RESPONSIVE INTERFACE</small><p>Desktop 1440 · Mobile 390</p><p>© 2025 · Projeto SGI</p></div>
+      </div>
+    </footer>
+
+    <script type="module" src="/app.js"></script>
+    <!-- figma:body-end -->
+  </body>
+</html>
